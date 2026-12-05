@@ -1,0 +1,3 @@
+Q1: Because package should only run after the tests pass, we dont want to build an image from broken code. If one test job fails package gets skipped and no image is built, our red run proves it because package showed skipped.
+Q2: Continuous delivery means every change that passes the pipeline is ready to release but a person still has to approve it to go to production. Continuous deployment means every change that passes goes to production automatically with no approval.
+Q3: Github actions is hosted by github and runs on their runners, jenkins is a server you install and maintain yourself. A company would choose jenkins to keep everything on their own servers for security, or because their code is not on github.
